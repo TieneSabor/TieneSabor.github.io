@@ -1,0 +1,52 @@
+---
+---
+@article{huang_proactivity,
+  title = {Effects of Proactivity of Robot Behavior and Robot Failures on Humans and Robots Achieving a Shared Goal},
+  author = {Violette, Andrew and Huang, Bo-Ruei and Hu, Yuhan and Tun, Zin Yamin and Gundana, David and Wicaksono, Geneustace J. and Petersen, Kirstin H. and Hoffman, Guy and Kress-Gazit, Hadas},
+  journal = {International Journal of Robotics Research},
+  year = {2026},
+  note = {Accepted},
+  annotation = {Equal contribution: Andrew Violette and Bo-Ruei Huang.},
+  abstract = {
+    We present a study, where an autonomous mobile robot assists participants in exiting a building during a mock evacuation scenario. 
+    For ecological validity, the participant has an additional goal of collecting items along the way.
+    We compare two robot strategies: robot-initiated evacuation, where the robot immediately moves towards the exit, and human-initiated evacuation, where the robot does not leave until the user indicates they are ready. 
+    Both strategies were automatically synthesized from high-level specifications.
+    We analyze performance differences using a between-participant study (n=33) in a mock evacuation from a university hallway.
+    The proactive robot strategy resulted in faster evacuations and fewer items collected, indicating higher levels of collaboration. 
+    In addition, from interview and video coding, we identify a disruptive feedback loop of robot autonomy failure and lack of compliance with the shared evacuation task. For example, when the robot stopped for even a short period of time, the participant went to collect items. When the participant collected items for any reason, the robot lost track of the user, causing the robot to stop.
+    This offers insight into how unexpected robot behavior or noncompliant user behavior, even if brief, can cascade into failed interactions.
+    Proactive robot behavior protects against this failure loop by more aggressively pushing the user towards the shared goal.
+  },
+  preview = {huang_proactivity.jpeg}
+}
+
+@article{huang_swarm,
+  title = {Online Modifications of High-Level Swarm Behaviors},
+  author = {Huang, Bo-Ruei and Kress-Gazit, Hadas},
+  journal = {IEEE Robotics and Automation Letters},
+  year = {2026},
+  volume = {11},
+  number = {2},
+  doi = {10.1109/LRA.2025.3648501},
+  abstract = {
+    Recent work has demonstrated how one can write high-level specifications for swarm behaviors and automatically create controllers for the individual robots to achieve the overall swarm task. In this paper, we address the question of how to modify, during execution, the desired behavior while maintaining guarantees on the behavior, if possible; we define three types of modification: changing the maximum number of robots in a region of the workspace, changing the connectivity of the workspace, and redistributing robots. During execution, if the specification is modified, we update the controller by creating local patches.  Given the starting and ending state of the patch, we jointly use a symbolic synthesis tool and a constraint programming solver to synthesize robot control.  We demonstrate our approach in simulation.
+  },
+  preview = {huang_swarm_fast.gif}
+}
+
+@article{huang_stl,
+  title = {Space-Time Robustness and Synthesis for Event-Based Signal Temporal Logic},
+  author = {Huang, Bo-Ruei and Kress-Gazit, Hadas},
+  journal = {arXiv},
+  year = {2026},
+  doi = {10.48550/arXiv.2612.24940},
+  arxiv = {2612.24940},
+  abstract = {
+    Control synthesis from high-level specifications enables robots to perform complex, time-dependent tasks. When the tasks are given as Signal Temporal Logic (STL) specifications, we can further reason about the spatial or temporal robustness of the resulting robot behavior. 
+    This paper presents two contributions; first, we introduce space-time robustness, a generalized robustness measure that unifies and extends spatial and temporal robustness, allowing users to prioritize spatial, temporal, or combined aspects for different parts of a task. We compare this new notion of robustness to other robustness definitions in the literature. 
+    Second, building on this new robustness definition, we provide a control synthesis algorithm for Event-based STL (EvSTL), which incorporates uncontrollable events and moving obstacles. We demonstrate our algorithms in simulations and with a physical robot.
+  },
+  pdf = {stl_robustness.pdf},
+  preview = {huang_stl.png}
+}
